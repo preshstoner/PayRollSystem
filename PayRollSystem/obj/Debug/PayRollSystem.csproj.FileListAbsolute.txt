@@ -1,0 +1,8 @@
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\bin\Debug\PayRollSystem.exe.config
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\bin\Debug\PayRollSystem.exe
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\bin\Debug\PayRollSystem.pdb
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\obj\Debug\PayRollSystem.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\obj\Debug\PayRollSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\obj\Debug\PayRollSystem.exe
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\obj\Debug\PayRollSystem.pdb
+C:\Users\USER\OneDrive\Desktop\C#\PayRollSystem\obj\Debug\PayRollSystem.exe.config
